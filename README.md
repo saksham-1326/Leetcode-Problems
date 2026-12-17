@@ -81,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1480-running-sum-of-1d-array](https://github.com/saksham-1326/Leetcode-Problems/tree/master/1480-running-sum-of-1d-array) |
 | [1732-find-the-highest-altitude](https://github.com/saksham-1326/Leetcode-Problems/tree/master/1732-find-the-highest-altitude) |
 | [1991-find-the-middle-index-in-array](https://github.com/saksham-1326/Leetcode-Problems/tree/master/1991-find-the-middle-index-in-array) |
+| [2485-find-the-pivot-integer](https://github.com/saksham-1326/Leetcode-Problems/tree/master/2485-find-the-pivot-integer) |
 | [2574-left-and-right-sum-differences](https://github.com/saksham-1326/Leetcode-Problems/tree/master/2574-left-and-right-sum-differences) |
 ## Math
 |  |
@@ -108,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0877-stone-game](https://github.com/saksham-1326/Leetcode-Problems/tree/master/0877-stone-game) |
 | [1323-maximum-69-number](https://github.com/saksham-1326/Leetcode-Problems/tree/master/1323-maximum-69-number) |
 | [2235-add-two-integers](https://github.com/saksham-1326/Leetcode-Problems/tree/master/2235-add-two-integers) |
+| [2485-find-the-pivot-integer](https://github.com/saksham-1326/Leetcode-Problems/tree/master/2485-find-the-pivot-integer) |
 | [3875-construct-uniform-parity-array-i](https://github.com/saksham-1326/Leetcode-Problems/tree/master/3875-construct-uniform-parity-array-i) |
 ## Greedy
 |  |
